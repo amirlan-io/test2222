@@ -1,0 +1,23 @@
+.button {
+    padding: 0.7rem 1.1rem;
+    border: 1px solid #d7dbe8;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-weight: 600;
+    margin-right: 0.7rem;
+    margin-bottom: 0.7rem;
+    background: #ffffff;
+    color: #1e2442;
+}
+.button:hover {
+    border-color: #7a6cff;
+    color: #5f50eb;
+    transform: translateY(-1px);
+}
+.button.active {
+    background: linear-gradient(135deg, #6f61ff, #4f9dff);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 8px 20px rgba(84, 116, 255, 0.25);
+}
